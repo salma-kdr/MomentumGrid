@@ -1,0 +1,17 @@
+{
+  "name": "momentum-grid-supabase",
+  "version": "1.0.0",
+  "description": "Momentum Grid Supabase backend migrations and tooling",
+  "type": "module",
+  "scripts": {
+    "run-migrations": "node scripts/run-migrations.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.47.0",
+    "dotenv": "^16.4.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "supabase": "^2.77.0"
+  }
+}
